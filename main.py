@@ -24,8 +24,8 @@ OUTPUT_PATH = Path("/output/entry.txt")
 
 
 def main() -> None:
-    if not 1 <= len(CALL) <= 400:
-        raise ValueError(f"CALL is {len(CALL)} chars; gate is 1-400")
+    if not 1 <= len(CALL) <= 400 or not CALL.strip():
+        raise ValueError(f"CALL is {len(CALL)} chars; gate is 1-400, non-blank")
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(CALL + "\n", encoding="utf-8")
     print(f"Wrote {len(CALL)} characters to {OUTPUT_PATH}")
