@@ -2,17 +2,17 @@
 """BTC Tomorrow: Sharpest Price Call Wins — make.fun entry.
 
 Writes the final price call to /output/entry.txt.
-The call: BTC fades the FOMC-day rebound toward $45,000 tomorrow,
-invalidated on a daily close above $49,350.
+The call: BTC fades the FOMC-day rebound toward $45,000 tomorrow
+(9 Dec), invalidated on a 9 Dec UTC daily close above $48,800.
 """
 
 from pathlib import Path
 
 CALL = (
-    "BTC falls back toward $45,000 tomorrow as the FOMC delivers its "
-    "fully priced 25bp hike with a hawkish 2027 dot plot, draining the "
-    "short-covering rebound off $40,800 while spot ETF outflows keep "
-    "running. The call is dead on a daily close above $49,350."
+    "BTC falls toward $45,000 tomorrow (9 Dec) as the FOMC delivers its "
+    "priced 25bp hike alongside a 2-hike 2027 dot plot above the 1-hike "
+    "consensus, extending the rejection off $48,767. The call is dead on "
+    "a 9 Dec UTC daily close above $48,800."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
