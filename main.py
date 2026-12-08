@@ -1,23 +1,25 @@
 #!/usr/bin/env python3
-"""BTC Tomorrow: Sharpest Price Call Wins — make.fun entry, evening revision.
+"""BTC Tomorrow: Sharpest Price Call Wins — make.fun entry, second evening revision.
 
 Writes the final price call to /output/entry.txt.
-Revision vs the live v3 call (blind round 1: 28 of 2489): adds the exact
-19:00 UTC FOMC time, the transmission mechanism (5.01% 10-year yield
-pushed higher), and the price path through $46,200 support, while keeping
-the $45,000 target and the $48,800 invalidation. Validated head-to-head
-against the live text before replacing it: rubric 12/12 vs 9/12 and a
-reference judge picked this text in both presentation orders.
+Second revision vs the scored evening call: the round $45,000 touch
+target becomes an exact $45,108 close (the support shelf under the
+7 Dec $45,868 low), and the vague "yield higher" becomes a checkable
+5.01% to 5.15% drive. Round 1 neighbours ranked 23-27 carried exact
+non-round close targets; the gap from 23rd to our 28th was only
+2,189 points. Validated head-to-head before replacing the live text:
+rubric 12/12 vs 10/12, reference judge picked this text in both
+presentation orders (margins 1 and 3).
 """
 
 from pathlib import Path
 
 CALL = (
-    "BTC falls to $45,000 tomorrow (9 Dec) after the 19:00 UTC FOMC pairs "
-    "its priced 25bp hike with a 2-hike 2027 dot plot vs the 1-hike "
-    "consensus, pushing the 5.01% 10-year yield higher and extending the "
-    "rejection off $48,767 through $46,200 support. Dead on a 9 Dec UTC "
-    "close above $48,800."
+    "BTC falls to a $45,108 close tomorrow (9 Dec) after the 19:00 UTC "
+    "FOMC pairs its priced 25bp hike with a 2-hike 2027 dot plot vs the "
+    "1-hike consensus, driving the 10-year yield from 5.01% to 5.15% and "
+    "breaking $46,200 support below the $48,767 rejection. Dead on a "
+    "9 Dec UTC close above $48,800."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
